@@ -2,6 +2,7 @@
 __result = begin # hide
   
 using CairoMakie
+CairoMakie.activate!() # hide
 
 f = Figure()
 
@@ -20,6 +21,6 @@ Legend(f[1, 2],
 f
 
   end # hide
-  save(joinpath(@OUTPUT, "example_1011103331786001230.png"), __result) # hide
-  
+  save(joinpath(@OUTPUT, "example_17379545052404395544.png"), __result) # hide
+  save(joinpath(@OUTPUT, "example_17379545052404395544.svg"), __result) # hide
   nothing # hide

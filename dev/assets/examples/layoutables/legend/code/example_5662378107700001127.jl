@@ -32,5 +32,5 @@ f
 
   end # hide
   save(joinpath(@OUTPUT, "example_5662378107700001127.png"), __result) # hide
-  
+  save(joinpath(@OUTPUT, "example_5662378107700001127.svg"), __result) # hide
   nothing # hide

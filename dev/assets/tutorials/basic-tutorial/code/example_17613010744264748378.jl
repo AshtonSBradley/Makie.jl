@@ -16,5 +16,5 @@ current_figure()
 
   end # hide
   save(joinpath(@OUTPUT, "example_17613010744264748378.png"), __result) # hide
-  
+  save(joinpath(@OUTPUT, "example_17613010744264748378.svg"), __result) # hide
   nothing # hide

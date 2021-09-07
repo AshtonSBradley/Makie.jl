@@ -16,5 +16,5 @@ fig
 
   end # hide
   save(joinpath(@OUTPUT, "example_14555578102859101249.png"), __result) # hide
-  
+  save(joinpath(@OUTPUT, "example_14555578102859101249.svg"), __result) # hide
   nothing # hide

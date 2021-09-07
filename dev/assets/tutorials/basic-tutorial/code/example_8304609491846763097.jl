@@ -10,5 +10,5 @@ scatter(x, y)
 
   end # hide
   save(joinpath(@OUTPUT, "example_8304609491846763097.png"), __result) # hide
-  
+  save(joinpath(@OUTPUT, "example_8304609491846763097.svg"), __result) # hide
   nothing # hide

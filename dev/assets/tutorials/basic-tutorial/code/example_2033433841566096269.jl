@@ -13,5 +13,5 @@ scatter(x, y, color = colors, markersize = 20)
 
   end # hide
   save(joinpath(@OUTPUT, "example_2033433841566096269.png"), __result) # hide
-  
+  save(joinpath(@OUTPUT, "example_2033433841566096269.svg"), __result) # hide
   nothing # hide

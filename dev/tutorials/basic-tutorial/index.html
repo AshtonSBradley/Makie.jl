@@ -193,7 +193,7 @@ y &#61; sin.&#40;x&#41;
 lines&#40;x, y&#41;</code></pre></p>
 <p>
   <a id="example_7476458710482869362">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_7476458710482869362.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_7476458710482869362.svg" alt=""> 
   </a>
   
 <p>Another common function is <a href="/dev/examples/plotting_functions/scatter/index.html#scatter">scatter</a>.</p>
@@ -204,7 +204,7 @@ y &#61; sin.&#40;x&#41;
 scatter&#40;x, y&#41;</code></pre></p>
 <p>
   <a id="example_8304609491846763097">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_8304609491846763097.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_8304609491846763097.svg" alt=""> 
   </a>
   
 <h2 id="multiple_plots"><a href="#multiple_plots" class="header-anchor">Multiple plots</a></h2>
@@ -221,7 +221,7 @@ lines&#33;&#40;x, y2&#41;
 current_figure&#40;&#41;</code></pre></p>
 <p>
   <a id="example_14401808332526033325">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_14401808332526033325.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_14401808332526033325.svg" alt=""> 
   </a>
   
 <p>The second <code>lines&#33;</code> call plots into the axis created by the first <code>lines</code> call. If you don&#39;t specify an axis to plot into, it&#39;s as if you had called <code>lines&#33;&#40;current_axis&#40;&#41;, ...&#41;</code>.</p>
@@ -239,7 +239,7 @@ lines&#33;&#40;x, y2, color &#61; :blue&#41;
 current_figure&#40;&#41;</code></pre></p>
 <p>
   <a id="example_16104267023422442261">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_16104267023422442261.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_16104267023422442261.svg" alt=""> 
   </a>
   
 <p>Other plotting functions have different attributes. The function <code>scatter</code>, for example, does not only have the <code>color</code> attribute, but also a <code>markersize</code> attribute.</p>
@@ -254,7 +254,7 @@ scatter&#33;&#40;x, y2, color &#61; :blue, markersize &#61; 10&#41;
 current_figure&#40;&#41;</code></pre></p>
 <p>
   <a id="example_14348472925365601418">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_14348472925365601418.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_14348472925365601418.svg" alt=""> 
   </a>
   
 <p>If you save the plot object returned from a call like <code>scatter&#33;</code>, you can also manipulate its attributes later with the syntax <code>plot.attribute &#61; new_value</code>.</p>
@@ -271,7 +271,7 @@ sc.markersize &#61; 20
 current_figure&#40;&#41;</code></pre></p>
 <p>
   <a id="example_17613010744264748378">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_17613010744264748378.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_17613010744264748378.svg" alt=""> 
   </a>
   
 <h2 id="array_attributes"><a href="#array_attributes" class="header-anchor">Array attributes</a></h2>
@@ -289,7 +289,7 @@ sc &#61; scatter&#33;&#40;x, y2, color &#61; range&#40;0, 1, length&#61;100&#41;
 current_figure&#40;&#41;</code></pre></p>
 <p>
   <a id="example_10357445111122165713">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_10357445111122165713.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_10357445111122165713.svg" alt=""> 
   </a>
   
 <p>Note that the color array does not actually contain colors, rather the numerical values are mapped to the plot&#39;s <code>colormap</code>. There are many different colormaps to choose from, take a look on the <a href="/dev/documentation/colors/index.html#colors">Colors</a> page.</p>
@@ -299,7 +299,7 @@ current_figure&#40;&#41;</code></pre></p>
 current_figure&#40;&#41;</code></pre></p>
 <p>
   <a id="example_8125838355419472826">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_8125838355419472826.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_8125838355419472826.svg" alt=""> 
   </a>
   
 <p>Of course you can also use an array of colors directly, in which case the <code>colorrange</code> is ignored:</p>
@@ -313,7 +313,7 @@ colors &#61; repeat&#40;&#91;:crimson, :dodgerblue, :slateblue1, :sienna1, :orch
 scatter&#40;x, y, color &#61; colors, markersize &#61; 20&#41;</code></pre></p>
 <p>
   <a id="example_2033433841566096269">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_2033433841566096269.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_2033433841566096269.svg" alt=""> 
   </a>
   
 <h2 id="simple_legend"><a href="#simple_legend" class="header-anchor">Simple legend</a></h2>
@@ -330,7 +330,7 @@ axislegend&#40;&#41;
 current_figure&#40;&#41;</code></pre></p>
 <p>
   <a id="example_2618343872335953557">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_2618343872335953557.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_2618343872335953557.svg" alt=""> 
   </a>
   
 <h2 id="subplots"><a href="#subplots" class="header-anchor">Subplots</a></h2>
@@ -349,7 +349,7 @@ lines&#40;fig&#91;2, 1:2&#93;, x, y, color &#61; :green&#41;
 fig</code></pre></p>
 <p>
   <a id="example_14555578102859101249">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_14555578102859101249.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_14555578102859101249.svg" alt=""> 
   </a>
   
 <p>Each <code>lines</code> call creates a new axis in the position given as the first argument, that&#39;s why we use <code>lines</code> and not <code>lines&#33;</code> here.</p>
@@ -366,7 +366,7 @@ ax3 &#61; Axis&#40;fig&#91;2, 1:2&#93;&#41;
 fig</code></pre></p>
 <p>
   <a id="example_17115619397357073819">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_17115619397357073819.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_17115619397357073819.svg" alt=""> 
   </a>
   
 <p>And then we can continue to plot into these empty axes.</p>
@@ -376,7 +376,7 @@ lines&#33;&#40;ax3, 0..10, sqrt&#41;
 fig</code></pre></p>
 <p>
   <a id="example_17749365253106285125">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_17749365253106285125.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_17749365253106285125.svg" alt=""> 
   </a>
   
 <p>Note, the notation <code>0..10</code> above creates a closed interval from <code>0</code> to <code>10</code> &#40;see <a href="https://github.com/JuliaMath/IntervalSets.jl"><code>IntervalSets.jl</code></a> for further details&#41;.</p>
@@ -391,7 +391,7 @@ ax3.xlabel &#61; &quot;time&quot;
 fig</code></pre></p>
 <p>
   <a id="example_13557654570063234937">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_13557654570063234937.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_13557654570063234937.svg" alt=""> 
   </a>
   
 <h2 id="legend_and_colorbar"><a href="#legend_and_colorbar" class="header-anchor">Legend and Colorbar</a></h2>
@@ -407,7 +407,7 @@ Legend&#40;fig&#91;1:2, 2&#93;, &#91;l1, l2&#93;, &#91;&quot;sin&quot;, &quot;co
 fig</code></pre></p>
 <p>
   <a id="example_16508636194737698766">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_16508636194737698766.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_16508636194737698766.svg" alt=""> 
   </a>
   
 <p>The <a href="/dev/examples/layoutables/colorbar/index.html#colorbar">Colorbar</a> works in a very similar way. We just need to pass a position in the figure to it, and one plot object. In this example, we use a <code>heatmap</code>.</p>
@@ -419,7 +419,7 @@ Colorbar&#40;fig&#91;1, 2&#93;, hm&#41;
 fig</code></pre></p>
 <p>
   <a id="example_8050001396277137576">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_8050001396277137576.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_8050001396277137576.svg" alt=""> 
   </a>
   
 <p>The previous short syntax is basically equivalent to this longer, manual version. You can switch between those workflows however you please.</p>
@@ -432,7 +432,7 @@ Colorbar&#40;fig&#91;1, 2&#93;, hm&#41;
 fig</code></pre></p>
 <p>
   <a id="example_6225888241151240853">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_6225888241151240853.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_6225888241151240853.svg" alt=""> 
   </a>
   
 <h2 id="passing_attributes_to_figure_and_axis"><a href="#passing_attributes_to_figure_and_axis" class="header-anchor">Passing attributes to Figure and Axis</a></h2>
@@ -446,7 +446,7 @@ heatmap&#40;randn&#40;20, 20&#41;,
 &#41;</code></pre></p>
 <p>
   <a id="example_15035588595016389094">
-   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_15035588595016389094.png" alt=""> 
+   <img src="/dev/assets/tutorials/basic-tutorial/code/output/example_15035588595016389094.svg" alt=""> 
   </a>
   
 <p>If you set only one attribute, be careful to do <code>axis &#61; &#40;key &#61; value,&#41;</code> &#40;note the trailing comma&#41;, otherwise you&#39;re not creating a <code>NamedTuple</code> but a local variable <code>key</code>.</p>
